@@ -1,0 +1,19 @@
+zh:
+  label_session_control: 会话控制
+  label_session_control_manage: 管理用户多端登录
+  label_session_control_single_only: 仅单设备
+  label_session_control_multi_allowed: 允许多设备
+  field_allow_multi_session: 允许多设备同时登录
+  field_default_allow_multi_session: 新用户默认允许多设备登录
+  text_allow_multi_session_hint: 勾选后，该用户可同时保持多个在线会话；未勾选时仅允许单设备，新登录会踢掉旧会话。
+  text_default_allow_multi_session_hint: 默认关闭（仅单设备）。仅对新建用户生效，已有用户可在用户列表或用户编辑页单独设置。用户 CSV 导入/导出支持「允许多设备同时登录」列；导入时未填写该列则沿用此默认，填写时需为「是/否」或 1/0。用户列表中可对任意用户执行「踢下线」，立即清除其所有在线会话。
+  error_session_control_allow_multi_session_invalid_value: "「允许多设备同时登录」的值「%{value}」无效，请填写 %{yes}、%{no}、1 或 0。"
+  text_session_control_intro: 在此为每个账号设置是否允许多设备同时登录。不允许时，同一账号在新设备登录后，旧设备会话会在下次请求时失效。用户列表中可使用「单设备/多设备」切换策略，或使用「踢下线」图标立即将该用户从所有设备强制登出（不能踢当前登录的管理员自己）。
+  notice_session_control_updated: "用户 %{login} 的多端登录设置已更新。"
+  error_session_control_update_failed: "用户 %{login} 的多端登录设置更新失败。"
+  button_set_single_session: 单设备
+  button_set_multi_session: 多设备
+  button_kick_offline: 踢下线
+  text_kick_offline_confirm: "确定将用户 %{login} 从所有设备踢下线吗？"
+  notice_session_control_kicked: "用户 %{login} 已从所有设备踢下线。"
+  error_session_control_cannot_kick_self: 不能踢下线当前登录的账号。

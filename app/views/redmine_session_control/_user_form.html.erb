@@ -1,0 +1,7 @@
+<% if User.current.admin? %>
+<p>
+  <%= form.label :allow_multi_session, l(:field_allow_multi_session) %>
+  <%= form.check_box :allow_multi_session, checked: user.allow_multi_session? %>
+  <em class="info"><%= l(:text_allow_multi_session_hint) %></em>
+</p>
+<% end %>

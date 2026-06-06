@@ -1,0 +1,19 @@
+en:
+  label_session_control: Session control
+  label_session_control_manage: Manage multi-device login
+  label_session_control_single_only: Single device only
+  label_session_control_multi_allowed: Multi-device allowed
+  field_allow_multi_session: Allow multi-device login
+  field_default_allow_multi_session: Allow multi-device login for new users by default
+  text_allow_multi_session_hint: When checked, the user may keep multiple active sessions. When unchecked, only single-device login is allowed and a new login invalidates older sessions.
+  text_default_allow_multi_session_hint: Off by default (single device only). Applies to newly created users only. Existing users can be configured on the users list or edit page. User CSV import/export supports the allow multi-device login column; blank values use this default, filled values must be yes, no, 1, or 0. Use Kick offline on the users list to sign a user out from all browsers immediately.
+  error_session_control_allow_multi_session_invalid_value: "Invalid value \"%{value}\" for allow multi-device login. Use %{yes}, %{no}, 1, or 0."
+  text_session_control_intro: Configure whether each account may stay logged in on multiple devices. When disabled, a new login invalidates older sessions on the next request. On the users list, toggle single/multi-device policy or use the kick-offline icon to sign a user out from all browsers immediately (you cannot kick your own account).
+  notice_session_control_updated: "Multi-device login setting updated for user %{login}."
+  error_session_control_update_failed: "Failed to update multi-device login setting for user %{login}."
+  button_set_single_session: Single device
+  button_set_multi_session: Multi-device
+  button_kick_offline: Sign out
+  text_kick_offline_confirm: "Sign out user %{login} from all devices?"
+  notice_session_control_kicked: "User %{login} has been signed out from all devices."
+  error_session_control_cannot_kick_self: You cannot sign out your own account here.

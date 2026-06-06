@@ -1,0 +1,13 @@
+<p>
+  <label><%= l(:field_default_allow_multi_session) %></label>
+  <%= select_tag 'settings[default_allow_multi_session]',
+                 options_for_select(
+                   [[l(:general_text_yes), '1'], [l(:general_text_no), '0']],
+                   @settings['default_allow_multi_session']
+                 ) %>
+  <em class="info"><%= l(:text_default_allow_multi_session_hint) %></em>
+</p>
+
+<p>
+  <%= link_to l(:label_session_control_manage), users_path %>
+</p>
